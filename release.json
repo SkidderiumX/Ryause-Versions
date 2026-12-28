@@ -1,17 +1,26 @@
 {
   "schema": 1,
   "channel": "release",
-  "updated": "2026-12-20",
+  "updated": "2026-12-28",
   "latest": {
-    "id": "122026+11",
-    "name": "Ryause 122026+11",
-    "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/release-122026%2B11/Ryause-122026%2B11.jar",
-    "sha256": "2aa7bd5c7f816b129b12030307a8a2671b8bcb69ebed64f23c46b3ebf32055e9",
+    "id": "122826+1",
+    "name": "Ryause 122826+1",
+    "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/release-122826%2B1/Ryause-122826%2B1.jar",
+    "sha256": "8883c6f09aa5a88e13b539a79a93108614b4744ed90b41164047064c018cd4ab",
     "mc": "1.8.9",
     "forge": "1.8.9-11.15.1.2318",
     "notes": "Release channel payload for the Ryause launcher."
   },
   "versions": [
+    {
+      "id": "122826+1",
+      "name": "Ryause 122826+1",
+      "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/release-122826%2B1/Ryause-122826%2B1.jar",
+      "sha256": "8883c6f09aa5a88e13b539a79a93108614b4744ed90b41164047064c018cd4ab",
+      "mc": "1.8.9",
+      "forge": "1.8.9-11.15.1.2318",
+      "notes": "Release channel payload for the Ryause launcher."
+    },
     {
       "id": "122026+11",
       "name": "Ryause 122026+11",

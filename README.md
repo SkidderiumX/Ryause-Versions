@@ -2,8 +2,13 @@
 
 Payload manifests and release jars for the [Ryause Launcher](https://github.com/SkidderiumX/Ryause-Launcher).
 
-The launcher reads one manifest per channel from the raw URLs below. Each manifest points at a
+The Java launcher reads one manifest per channel from the raw URLs below. Each manifest points at a
 GitHub Release asset holding the client (Forge mod) jar for Minecraft 1.8.9.
+
+The Rust GPUI launcher does not read these manifests: it lists this repo's GitHub releases via the
+API (`release-<id>` / `beta-<id>` tags, first `.jar` asset + its `sha256:` digest). Keep both in
+sync — every published build needs its release/tag **and** a manifest entry with the same id and
+SHA-256 (steps below).
 
 - Release: `https://raw.githubusercontent.com/SkidderiumX/Ryause-Versions/main/release.json`
 - Beta: `https://raw.githubusercontent.com/SkidderiumX/Ryause-Versions/main/beta.json`
