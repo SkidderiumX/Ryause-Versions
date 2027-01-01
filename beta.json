@@ -3,9 +3,9 @@
   "channel": "beta",
   "updated": "2027-01-01",
   "latest": {
-    "id": "010127+1",
-    "name": "Ryause Beta 010127+1",
-    "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/beta-010127%2B1/Ryause-Beta-010127%2B1.jar",
+    "id": "20270101+1",
+    "name": "Ryause Beta 20270101+1",
+    "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/beta-20270101%2B1/Ryause-Beta-20270101%2B1.jar",
     "sha256": "fa951da87c3494502d1676f18397d7db635e417f67ce602efc5e1e23d50955ce",
     "mc": "1.8.9",
     "forge": "1.8.9-11.15.1.2318",
@@ -13,9 +13,9 @@
   },
   "versions": [
     {
-      "id": "010127+1",
-      "name": "Ryause Beta 010127+1",
-      "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/beta-010127%2B1/Ryause-Beta-010127%2B1.jar",
+      "id": "20270101+1",
+      "name": "Ryause Beta 20270101+1",
+      "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/beta-20270101%2B1/Ryause-Beta-20270101%2B1.jar",
       "sha256": "fa951da87c3494502d1676f18397d7db635e417f67ce602efc5e1e23d50955ce",
       "mc": "1.8.9",
       "forge": "1.8.9-11.15.1.2318",

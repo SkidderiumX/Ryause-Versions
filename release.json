@@ -3,9 +3,9 @@
   "channel": "release",
   "updated": "2027-01-01",
   "latest": {
-    "id": "010127+1",
-    "name": "Ryause 010127+1",
-    "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/release-010127%2B1/Ryause-010127%2B1.jar",
+    "id": "20270101+1",
+    "name": "Ryause 20270101+1",
+    "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/release-20270101%2B1/Ryause-20270101%2B1.jar",
     "sha256": "5797a6c7649789e47bb0ba8c2ebdff88d3b19385bcd48857b0bf01297bc214e4",
     "mc": "1.8.9",
     "forge": "1.8.9-11.15.1.2318",
@@ -13,9 +13,9 @@
   },
   "versions": [
     {
-      "id": "010127+1",
-      "name": "Ryause 010127+1",
-      "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/release-010127%2B1/Ryause-010127%2B1.jar",
+      "id": "20270101+1",
+      "name": "Ryause 20270101+1",
+      "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/release-20270101%2B1/Ryause-20270101%2B1.jar",
       "sha256": "5797a6c7649789e47bb0ba8c2ebdff88d3b19385bcd48857b0bf01297bc214e4",
       "mc": "1.8.9",
       "forge": "1.8.9-11.15.1.2318",
