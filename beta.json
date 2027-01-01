@@ -1,17 +1,26 @@
 {
   "schema": 1,
   "channel": "beta",
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "latest": {
-    "id": "122826+1",
-    "name": "Ryause Beta 122826+1",
-    "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/beta-122826%2B1/Ryause-Beta-122826%2B1.jar",
-    "sha256": "3766df38e2363b6518129e2ac2da803b451742b110c20d05c2778631bc534cdc",
+    "id": "010127+1",
+    "name": "Ryause Beta 010127+1",
+    "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/beta-010127%2B1/Ryause-Beta-010127%2B1.jar",
+    "sha256": "fa951da87c3494502d1676f18397d7db635e417f67ce602efc5e1e23d50955ce",
     "mc": "1.8.9",
     "forge": "1.8.9-11.15.1.2318",
     "notes": "Beta channel payload for the Ryause launcher. May be unstable."
   },
   "versions": [
+    {
+      "id": "010127+1",
+      "name": "Ryause Beta 010127+1",
+      "jar": "https://github.com/SkidderiumX/Ryause-Versions/releases/download/beta-010127%2B1/Ryause-Beta-010127%2B1.jar",
+      "sha256": "fa951da87c3494502d1676f18397d7db635e417f67ce602efc5e1e23d50955ce",
+      "mc": "1.8.9",
+      "forge": "1.8.9-11.15.1.2318",
+      "notes": "Beta channel payload for the Ryause launcher. May be unstable."
+    },
     {
       "id": "122826+1",
       "name": "Ryause Beta 122826+1",
